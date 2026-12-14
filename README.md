@@ -53,8 +53,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,fastapi,django,go,ts,react,nextjs,cs,dotnet,swift,postgres,aws,gcp,terraform,docker,githubactions,linux&perline=9&theme=dark">
-    <img alt="Python, FastAPI, Django, Go, TypeScript, React, Next.js, C#, .NET, Swift, PostgreSQL, AWS, GCP, Terraform, Docker, GitHub Actions, Linux" src="https://skillicons.dev/icons?i=py,fastapi,django,go,ts,react,nextjs,cs,dotnet,swift,postgres,aws,gcp,terraform,docker,githubactions,linux&perline=9&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cfastapi%2Cdjango%2Cgo%2Cts%2Creact%2Cnextjs%2Ccs%2Cdotnet%2Cswift%2Cpostgres%2Caws%2Cgcp%2Cterraform%2Cdocker%2Cgithubactions%2Clinux&perline=9&theme=dark">
+    <img alt="Python, FastAPI, Django, Go, TypeScript, React, Next.js, C#, .NET, Swift, PostgreSQL, AWS, GCP, Terraform, Docker, GitHub Actions, Linux" src="https://skillicons.dev/icons?i=py%2Cfastapi%2Cdjango%2Cgo%2Cts%2Creact%2Cnextjs%2Ccs%2Cdotnet%2Cswift%2Cpostgres%2Caws%2Cgcp%2Cterraform%2Cdocker%2Cgithubactions%2Clinux&perline=9&theme=light">
   </picture>
 </p>
 
